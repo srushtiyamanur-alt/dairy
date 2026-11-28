@@ -5,7 +5,7 @@ supply=(int(input("supply in litres:50L")))
 
 #Calculate milk per litre and price per litre
 calculate = price*supply
-
+print("farmers quantity:",quantity)
 print("farmers name:", name)
 print("quantity of milk:", quantity)
 print("price per litre:", price)
